@@ -6,6 +6,25 @@ DataCare is a collaborative healthcare data analytics project investigating mate
 
 The project explores how data analytics and digital technology can support evidence-informed healthcare planning, identify gaps in healthcare delivery, and improve access to maternal healthcare services.
 
+## Interactive Excel Dashboard
+
+![DataCare Maternal Health Analytics Dashboard](./datacare-excel-dashboard.png)
+
+*Original Excel dashboard developed for the DataCare maternal health research project.*
+
+### Research Questions Addressed
+
+- How does distance to healthcare facilities relate to maternal health outcomes?
+- How accessible are primary healthcare facilities to local communities?
+- What patterns exist in the availability and utilization of local midwives and skilled birth attendants?
+- How do place of delivery and referral status relate to maternal health outcomes?
+- What geographical disparities exist across Nigeria's six geopolitical zones?
+
+The dashboard uses interactive filters, pivot tables, key performance indicators, and analytical visualizations to explore these research questions.
+
+The displayed figures describe the analyzed dataset and should not be interpreted as nationally representative mortality estimates.
+
+
 ## Project at a Glance
 
 | Metric | Details |
