@@ -23,6 +23,36 @@ The project explores how data analytics and digital technology can support evide
 The dashboard uses interactive filters, pivot tables, key performance indicators, and analytical visualizations to explore these research questions.
 
 The displayed figures describe the analyzed dataset and should not be interpreted as nationally representative mortality estimates.
+## MySQL Database and Healthcare Data Analysis
+
+The DataCare project uses MySQL to investigate maternal health outcomes, healthcare accessibility, and socioeconomic factors in Nigeria.
+
+### Technical Implementation
+
+- Database schema containing 32 fields.
+- SQL analysis addressing 12 research questions.
+- Data completeness assessment.
+- Conditional filtering and data aggregation.
+- Comparative analysis of healthcare and demographic factors.
+- Documented SQL queries and analytical explanations.
+
+### Key Research Areas
+
+- Distance to healthcare facilities.
+- Skilled birth attendance.
+- Referral and antenatal booking status.
+- Place of delivery and maternal outcomes.
+- Causes of maternal complications.
+- Insurance coverage and household income.
+
+### SQL Source Code
+
+[View MySQL Database Schema and Analytical Queries](./datacare-maternal-health-analysis.sql)
+
+The SQL script demonstrates the analytical methodology supporting the DataCare research project.
+
+Patient-level records are not included. The queries describe recorded outcomes and distributions rather than establishing causal relationships.
+
 
 
 ## Project at a Glance
