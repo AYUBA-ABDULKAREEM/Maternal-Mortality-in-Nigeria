@@ -174,3 +174,20 @@ This project was developed collaboratively by the MedInsight research team.
 ---
 
 *Leveraging data, technology, and responsible innovation to address real-world social challenges.*
+
+
+## Power BI Healthcare Analytics Dashboards
+
+### Maternal Death Analysis
+
+![Maternal Death Analysis](./datacare-powerbi-maternal-death.png)
+
+Analysis of maternal deaths by healthcare facility distance, age group, place of delivery, and geopolitical zone.
+
+### Patients Analysis
+
+![Patients Analysis](./datacare-powerbi-patients-analysis.png)
+
+Analysis of survival trends, skilled birth attendance, referral status, and patient demographics.
+
+These screenshots demonstrate Power BI report development, data visualization, dynamic filtering, and healthcare analytics without exposing individual patient records.
